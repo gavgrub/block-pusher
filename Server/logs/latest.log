@@ -1,0 +1,864 @@
+[17:56:50] [Server thread/INFO]: Starting minecraft server version 1.14.4
+[17:56:50] [Server thread/INFO]: Loading properties
+[17:56:50] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-cbd1a1b-3405493 (MC: 1.14.4) (Implementing API version 1.14.4-R0.1-SNAPSHOT)
+[17:56:50] [Server thread/INFO]: Debug logging is disabled
+[17:56:50] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[17:56:50] [Server thread/INFO]: Using 4 threads for Netty based IO
+[17:56:50] [Server thread/INFO]: Default game type: SURVIVAL
+[17:56:50] [Server thread/INFO]: Generating keypair
+[17:56:50] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:56:50] [Server thread/INFO]: Using default channel type
+[17:56:53] [Server thread/WARN]: Plugin RaspberryJuice v1.12.1 does not specify an api-version.
+[17:56:53] [Server thread/INFO]: [RaspberryJuice] Loading RaspberryJuice v1.12.1
+[17:56:53] [Server thread/INFO]: Preparing level "world"
+[17:56:53] [Server thread/INFO]: Reloading ResourceManager: Default, bukkit
+[17:56:54] [Server thread/INFO]: Loaded 6 recipes
+[17:56:54] [Server thread/INFO]: -------- World Settings For [world] --------
+[17:56:54] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[17:56:54] [Server thread/INFO]: View Distance: 10
+[17:56:54] [Server thread/INFO]: Item Merge Radius: 2.5
+[17:56:54] [Server thread/INFO]: Item Despawn Rate: 6000
+[17:56:54] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[17:56:54] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[17:56:54] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[17:56:54] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[17:56:54] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
+[17:56:54] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Cane Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Melon Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Potato Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Vine Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[17:56:54] [Server thread/INFO]: Max TNT Explosions: 100
+[17:56:54] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[17:56:54] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[17:56:54] [Server thread/INFO]: Mob Spawn Range: 6
+[17:56:54] [Server thread/INFO]: Experience Merge Radius: 3.0
+[17:56:54] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[17:56:55] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[17:56:55] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[17:56:55] [Server thread/INFO]: View Distance: 10
+[17:56:55] [Server thread/INFO]: Item Merge Radius: 2.5
+[17:56:55] [Server thread/INFO]: Item Despawn Rate: 6000
+[17:56:55] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[17:56:55] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[17:56:55] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[17:56:55] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[17:56:55] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
+[17:56:55] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Cane Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Melon Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Potato Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Vine Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Max TNT Explosions: 100
+[17:56:55] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[17:56:55] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[17:56:55] [Server thread/INFO]: Mob Spawn Range: 6
+[17:56:55] [Server thread/INFO]: Experience Merge Radius: 3.0
+[17:56:55] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[17:56:55] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[17:56:55] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[17:56:55] [Server thread/INFO]: View Distance: 10
+[17:56:55] [Server thread/INFO]: Item Merge Radius: 2.5
+[17:56:55] [Server thread/INFO]: Item Despawn Rate: 6000
+[17:56:55] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[17:56:55] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[17:56:55] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[17:56:55] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[17:56:55] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
+[17:56:55] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Cane Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Melon Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Potato Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Vine Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[17:56:55] [Server thread/INFO]: Max TNT Explosions: 100
+[17:56:55] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[17:56:55] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[17:56:55] [Server thread/INFO]: Mob Spawn Range: 6
+[17:56:55] [Server thread/INFO]: Experience Merge Radius: 3.0
+[17:56:55] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[17:56:55] [Server thread/INFO]: Preparing start region for dimension 'world'/minecraft:overworld
+[17:56:55] [Server thread/INFO]: Preparing spawn area: 0%
+[17:56:55] [Server thread/INFO]: Preparing spawn area: 0%
+[17:56:56] [Server thread/INFO]: Preparing spawn area: 1%
+[17:56:56] [Server thread/INFO]: Preparing spawn area: 65%
+[17:56:58] [Server-Worker-2/INFO]: Preparing spawn area: 83%
+[17:56:58] [Server-Worker-2/INFO]: Preparing spawn area: 83%
+[17:56:58] [Server-Worker-6/INFO]: Preparing spawn area: 83%
+[17:56:58] [Server thread/INFO]: Preparing spawn area: 84%
+[17:56:59] [Server-Worker-3/INFO]: Preparing spawn area: 97%
+[17:56:59] [Server thread/INFO]: Time elapsed: 4175 ms
+[17:56:59] [Server thread/INFO]: Preparing start region for dimension 'world_nether'/minecraft:the_nether
+[17:56:59] [Server thread/INFO]: Preparing spawn area: 0%
+[17:56:59] [Server-Worker-7/INFO]: Preparing spawn area: 83%
+[17:57:00] [Server-Worker-2/INFO]: Preparing spawn area: 83%
+[17:57:00] [Server-Worker-2/INFO]: Preparing spawn area: 94%
+[17:57:00] [Server thread/INFO]: Time elapsed: 1647 ms
+[17:57:00] [Server thread/INFO]: Preparing start region for dimension 'world_the_end'/minecraft:the_end
+[17:57:01] [Server thread/INFO]: Preparing spawn area: 0%
+[17:57:01] [Server-Worker-6/INFO]: Preparing spawn area: 83%
+[17:57:01] [Server thread/INFO]: Time elapsed: 869 ms
+[17:57:01] [Server thread/INFO]: [RaspberryJuice] Enabling RaspberryJuice v1.12.1
+[17:57:01] [Server thread/INFO]: [RaspberryJuice] Using host:port - 0.0.0.0:4711
+[17:57:01] [Server thread/INFO]: [RaspberryJuice] Using RELATIVE locations
+[17:57:01] [Server thread/INFO]: [RaspberryJuice] Using RIGHT clicks for hits
+[17:57:01] [Server thread/INFO]: [RaspberryJuice] ThreadListener Started
+[17:57:01] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[17:57:01] [Server thread/INFO]: Done (8.340s)! For help, type "help"
+[17:57:50] [User Authenticator #1/INFO]: UUID of player GavGrub is aa860762-dea3-4fc3-ae57-af32020b1800
+[17:57:50] [Server thread/INFO]: Welcome GavGrub[m
+[17:57:50] [Server thread/INFO]: GavGrub[/127.0.0.1:57126] logged in with entity id 311 at ([world]0.938100947430548, 63.0, 1.7246273681610242)
+[17:58:10] [Thread-7/INFO]: [RaspberryJuice] Starting input thread
+[17:58:10] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57136.
+[17:58:10] [Thread-8/INFO]: [RaspberryJuice] Starting output thread!
+[17:58:10] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[17:58:10] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[17:58:10] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[17:58:10] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57136.
+[17:58:33] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57139.
+[17:58:33] [Thread-9/INFO]: [RaspberryJuice] Starting input thread
+[17:58:33] [Thread-10/INFO]: [RaspberryJuice] Starting output thread!
+[17:58:33] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[17:58:33] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[17:58:33] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[17:58:33] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57139.
+[17:59:07] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57143.
+[17:59:07] [Thread-11/INFO]: [RaspberryJuice] Starting input thread
+[17:59:07] [Thread-12/INFO]: [RaspberryJuice] Starting output thread!
+[17:59:07] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[17:59:07] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[17:59:07] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[17:59:07] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57143.
+[17:59:43] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57190.
+[17:59:43] [Thread-14/INFO]: [RaspberryJuice] Starting output thread!
+[17:59:43] [Thread-13/INFO]: [RaspberryJuice] Starting input thread
+[17:59:43] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[17:59:43] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[17:59:43] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[17:59:43] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57190.
+[17:59:52] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57193.
+[17:59:52] [Thread-15/INFO]: [RaspberryJuice] Starting input thread
+[17:59:52] [Thread-16/INFO]: [RaspberryJuice] Starting output thread!
+[17:59:53] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[17:59:53] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[17:59:53] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[17:59:53] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57193.
+[18:00:17] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57199.
+[18:00:17] [Thread-18/INFO]: [RaspberryJuice] Starting output thread!
+[18:00:17] [Thread-17/INFO]: [RaspberryJuice] Starting input thread
+[18:00:18] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:00:18] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:00:18] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:00:18] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57199.
+[18:00:26] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57202.
+[18:00:26] [Thread-20/INFO]: [RaspberryJuice] Starting output thread!
+[18:00:26] [Thread-19/INFO]: [RaspberryJuice] Starting input thread
+[18:00:26] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:00:26] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:00:26] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:00:51] [Server thread/INFO]: Gave 1 [Stone Sword] to GavGrub
+[18:01:01] [Server thread/INFO]: GavGrub lost connection: Disconnected
+[18:01:01] [Server thread/INFO]: GavGrub left the game
+[18:01:22] [Thread-19/INFO]: [RaspberryJuice] Connection reset
+[18:01:22] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57202.
+[18:01:23] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57210.
+[18:01:23] [Thread-22/INFO]: [RaspberryJuice] Starting output thread!
+[18:01:23] [Thread-21/INFO]: [RaspberryJuice] Starting input thread
+[18:01:23] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:01:23] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:01:23] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:01:23] [Server thread/WARN]: [RaspberryJuice] Error occured handling command
+[18:01:23] [Server thread/WARN]: java.lang.NullPointerException
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleCommand(RemoteSession.java:360)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleLine(RemoteSession.java:163)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.tick(RemoteSession.java:143)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RaspberryJuicePlugin$TickHandler.run(RaspberryJuicePlugin.java:237)
+[18:01:23] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftTask.run(CraftTask.java:81)
+[18:01:23] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:394)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.b(MinecraftServer.java:1022)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.DedicatedServer.b(DedicatedServer.java:393)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.a(MinecraftServer.java:970)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.run(MinecraftServer.java:815)
+[18:01:23] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:829)
+[18:01:23] [Server thread/WARN]: [RaspberryJuice] Error occured handling command
+[18:01:23] [Server thread/WARN]: java.lang.NullPointerException
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleCommand(RemoteSession.java:398)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleLine(RemoteSession.java:163)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.tick(RemoteSession.java:143)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RaspberryJuicePlugin$TickHandler.run(RaspberryJuicePlugin.java:237)
+[18:01:23] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftTask.run(CraftTask.java:81)
+[18:01:23] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:394)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.b(MinecraftServer.java:1022)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.DedicatedServer.b(DedicatedServer.java:393)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.a(MinecraftServer.java:970)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.run(MinecraftServer.java:815)
+[18:01:23] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:829)
+[18:01:23] [Server thread/WARN]: [RaspberryJuice] Error occured handling command
+[18:01:23] [Server thread/WARN]: java.lang.NullPointerException
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleCommand(RemoteSession.java:382)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleLine(RemoteSession.java:163)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.tick(RemoteSession.java:143)
+[18:01:23] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RaspberryJuicePlugin$TickHandler.run(RaspberryJuicePlugin.java:237)
+[18:01:23] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftTask.run(CraftTask.java:81)
+[18:01:23] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:394)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.b(MinecraftServer.java:1022)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.DedicatedServer.b(DedicatedServer.java:393)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.a(MinecraftServer.java:970)
+[18:01:23] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.run(MinecraftServer.java:815)
+[18:01:23] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:829)
+[18:01:23] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57210.
+[18:02:07] [User Authenticator #2/INFO]: UUID of player GavGrub is aa860762-dea3-4fc3-ae57-af32020b1800
+[18:02:07] [Server thread/INFO]: Welcome GavGrub[m
+[18:02:07] [Server thread/INFO]: GavGrub[/127.0.0.1:57440] logged in with entity id 552 at ([world]1.034346417979906, 122.0, -3.0129693930716903)
+[18:02:13] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57443.
+[18:02:13] [Thread-23/INFO]: [RaspberryJuice] Starting input thread
+[18:02:13] [Thread-24/INFO]: [RaspberryJuice] Starting output thread!
+[18:02:13] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:02:13] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:02:13] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:02:23] [Server thread/INFO]: GavGrub lost connection: Disconnected
+[18:02:23] [Server thread/INFO]: GavGrub left the game
+[18:03:26] [User Authenticator #3/INFO]: UUID of player GavGrub is aa860762-dea3-4fc3-ae57-af32020b1800
+[18:03:26] [Server thread/INFO]: Welcome GavGrub[m
+[18:03:26] [Thread-23/INFO]: [RaspberryJuice] Connection reset
+[18:03:27] [Server thread/INFO]: GavGrub[/127.0.0.1:57626] logged in with entity id 559 at ([world]0.5704043641056467, 124.0, -2.458236040679626)
+[18:03:27] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57443.
+[18:03:47] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57639.
+[18:03:47] [Thread-25/INFO]: [RaspberryJuice] Starting input thread
+[18:03:47] [Thread-26/INFO]: [RaspberryJuice] Starting output thread!
+[18:03:47] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:03:47] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:03:47] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:04:31] [Thread-25/INFO]: [RaspberryJuice] Connection reset
+[18:04:31] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57639.
+[18:04:32] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57646.
+[18:04:32] [Thread-28/INFO]: [RaspberryJuice] Starting output thread!
+[18:04:32] [Thread-27/INFO]: [RaspberryJuice] Starting input thread
+[18:04:32] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:04:32] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:04:32] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:04:44] [Thread-27/INFO]: [RaspberryJuice] Connection reset
+[18:04:44] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57646.
+[18:04:45] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57649.
+[18:04:45] [Thread-29/INFO]: [RaspberryJuice] Starting input thread
+[18:04:45] [Thread-30/INFO]: [RaspberryJuice] Starting output thread!
+[18:04:45] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:04:45] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:04:45] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:05:18] [Thread-29/INFO]: [RaspberryJuice] Connection reset
+[18:05:19] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57649.
+[18:05:20] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57655.
+[18:05:20] [Thread-31/INFO]: [RaspberryJuice] Starting input thread
+[18:05:20] [Thread-32/INFO]: [RaspberryJuice] Starting output thread!
+[18:05:20] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:05:20] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:05:20] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:05:31] [Server thread/INFO]: Level 1 won![m
+[18:07:50] [Thread-31/INFO]: [RaspberryJuice] Connection reset
+[18:07:50] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57655.
+[18:07:51] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57694.
+[18:07:51] [Thread-33/INFO]: [RaspberryJuice] Starting input thread
+[18:07:51] [Thread-34/INFO]: [RaspberryJuice] Starting output thread!
+[18:07:51] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:07:52] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:07:53] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:07:54] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:07:54] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:08:10] [Thread-33/INFO]: [RaspberryJuice] Connection reset
+[18:08:11] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57694.
+[18:08:17] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57699.
+[18:08:17] [Thread-35/INFO]: [RaspberryJuice] Starting input thread
+[18:08:17] [Thread-36/INFO]: [RaspberryJuice] Starting output thread!
+[18:08:17] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:08:20] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:08:23] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:08:26] [Server thread/INFO]: =====================[m
+[18:08:26] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:08:26] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:08:47] [Server thread/INFO]: Level 1 won![m
+[18:08:53] [Server thread/INFO]: Resetting level...[m
+[18:08:53] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57699.
+[18:09:31] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57719.
+[18:09:31] [Thread-37/INFO]: [RaspberryJuice] Starting input thread
+[18:09:31] [Thread-38/INFO]: [RaspberryJuice] Starting output thread!
+[18:09:31] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:09:34] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:09:37] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:09:40] [Server thread/INFO]: ========== How to Play ==========[m
+[18:09:40] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:09:40] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:10:08] [Server thread/INFO]: Level 1 won![m
+[18:10:14] [Server thread/INFO]: Resetting level...[m
+[18:10:15] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57719.
+[18:11:04] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57729.
+[18:11:04] [Thread-39/INFO]: [RaspberryJuice] Starting input thread
+[18:11:04] [Thread-40/INFO]: [RaspberryJuice] Starting output thread!
+[18:11:04] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:11:07] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:11:10] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:11:13] [Server thread/INFO]: ========== How to Play ==========[m
+[18:11:13] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:11:13] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:12:03] [Thread-39/INFO]: [RaspberryJuice] Connection reset
+[18:12:03] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57729.
+[18:12:06] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57750.
+[18:12:06] [Thread-41/INFO]: [RaspberryJuice] Starting input thread
+[18:12:06] [Thread-42/INFO]: [RaspberryJuice] Starting output thread!
+[18:12:06] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:12:09] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:12:12] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:12:15] [Server thread/INFO]: ========== How to Play ==========[m
+[18:12:15] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:12:15] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:12:29] [Thread-41/INFO]: [RaspberryJuice] Connection reset
+[18:12:30] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57750.
+[18:12:31] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57755.
+[18:12:31] [Thread-43/INFO]: [RaspberryJuice] Starting input thread
+[18:12:31] [Thread-44/INFO]: [RaspberryJuice] Starting output thread!
+[18:12:31] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:12:34] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:12:37] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:12:40] [Server thread/INFO]: ========== How to Play ==========[m
+[18:12:40] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:12:40] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:12:47] [Server thread/INFO]: Level 1 won![m
+[18:13:02] [Server thread/INFO]: Level 2 won![m
+[18:13:04] [Server thread/INFO]: Resetting level...[m
+[18:13:04] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57755.
+[18:13:16] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57763.
+[18:13:16] [Thread-45/INFO]: [RaspberryJuice] Starting input thread
+[18:13:16] [Thread-46/INFO]: [RaspberryJuice] Starting output thread!
+[18:13:16] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:13:19] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:13:22] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:13:25] [Server thread/INFO]: ========== How to Play ==========[m
+[18:13:25] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:13:25] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:14:04] [Thread-45/INFO]: [RaspberryJuice] Connection reset
+[18:14:04] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57763.
+[18:14:06] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57770.
+[18:14:06] [Thread-47/INFO]: [RaspberryJuice] Starting input thread
+[18:14:06] [Thread-48/INFO]: [RaspberryJuice] Starting output thread!
+[18:14:06] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:14:09] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:14:12] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:14:15] [Server thread/INFO]: ========== How to Play ==========[m
+[18:14:15] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:14:15] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:14:30] [Thread-47/INFO]: [RaspberryJuice] Connection reset
+[18:14:30] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57770.
+[18:14:32] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57775.
+[18:14:32] [Thread-49/INFO]: [RaspberryJuice] Starting input thread
+[18:14:32] [Thread-50/INFO]: [RaspberryJuice] Starting output thread!
+[18:14:32] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:14:35] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:14:38] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:14:41] [Server thread/INFO]: ========== How to Play ==========[m
+[18:14:41] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:14:41] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:14:49] [Server thread/INFO]: Level 1 won![m
+[18:14:53] [Server thread/INFO]: Resetting level...[m
+[18:14:53] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57775.
+[18:15:20] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57778.
+[18:15:20] [Thread-51/INFO]: [RaspberryJuice] Starting input thread
+[18:15:20] [Thread-52/INFO]: [RaspberryJuice] Starting output thread!
+[18:15:20] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:15:23] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:15:26] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:15:29] [Server thread/INFO]: ========== How to Play ==========[m
+[18:15:29] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:15:29] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:15:37] [Server thread/INFO]: Level 1 won![m
+[18:15:52] [Server thread/INFO]: Level 2 won![m
+[18:15:57] [Server thread/INFO]: Resetting level...[m
+[18:15:57] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57778.
+[18:16:06] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57780.
+[18:16:06] [Thread-53/INFO]: [RaspberryJuice] Starting input thread
+[18:16:06] [Thread-54/INFO]: [RaspberryJuice] Starting output thread!
+[18:16:07] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:16:10] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:16:13] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:16:16] [Server thread/INFO]: ========== How to Play ==========[m
+[18:16:16] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:16:16] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:16:16] [Server thread/INFO]: Resetting level...[m
+[18:16:16] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57780.
+[18:17:12] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57789.
+[18:17:12] [Thread-55/INFO]: [RaspberryJuice] Starting input thread
+[18:17:12] [Thread-56/INFO]: [RaspberryJuice] Starting output thread!
+[18:17:12] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:17:15] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:17:18] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:17:21] [Server thread/INFO]: ========== How to Play ==========[m
+[18:17:21] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:17:21] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:17:23] [Server thread/INFO]: Resetting level...[m
+[18:17:32] [Server thread/INFO]: Level 1 won![m
+[18:17:32] [Server thread/INFO]: Level 1 won![m
+[18:17:57] [Thread-55/INFO]: [RaspberryJuice] Connection reset
+[18:17:57] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57789.
+[18:18:00] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57798.
+[18:18:00] [Thread-57/INFO]: [RaspberryJuice] Starting input thread
+[18:18:00] [Thread-58/INFO]: [RaspberryJuice] Starting output thread!
+[18:18:00] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:18:03] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:18:06] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:18:09] [Server thread/INFO]: ========== How to Play ==========[m
+[18:18:09] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:18:09] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:18:15] [Server thread/INFO]: Level 1 won![m
+[18:18:18] [Server thread/INFO]: Resetting level...[m
+[18:18:34] [Server thread/INFO]: Level 1 won![m
+[18:18:49] [Server thread/INFO]: Level 1 won![m
+[18:18:49] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57798.
+[18:19:29] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57812.
+[18:19:29] [Thread-59/INFO]: [RaspberryJuice] Starting input thread
+[18:19:29] [Thread-60/INFO]: [RaspberryJuice] Starting output thread!
+[18:19:29] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:19:32] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:19:35] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:19:38] [Server thread/INFO]: ========== How to Play ==========[m
+[18:19:38] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:19:38] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:19:44] [Server thread/INFO]: Level 0 won![m
+[18:19:44] [Server thread/INFO]: Level 0 won![m
+[18:19:49] [Server thread/INFO]: Level 1 won![m
+[18:19:59] [Server thread/INFO]: Level 2 won![m
+[18:19:59] [Server thread/INFO]: You win![m
+[18:20:00] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57812.
+[18:20:15] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57815.
+[18:20:15] [Thread-61/INFO]: [RaspberryJuice] Starting input thread
+[18:20:15] [Thread-62/INFO]: [RaspberryJuice] Starting output thread!
+[18:20:15] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:20:18] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:20:21] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:20:24] [Server thread/INFO]: ========== How to Play ==========[m
+[18:20:24] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:20:24] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:25:08] [Thread-61/INFO]: [RaspberryJuice] Connection reset
+[18:25:08] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57815.
+[18:25:10] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57846.
+[18:25:10] [Thread-63/INFO]: [RaspberryJuice] Starting input thread
+[18:25:10] [Thread-64/INFO]: [RaspberryJuice] Starting output thread!
+[18:25:10] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:25:13] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:25:16] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:25:19] [Server thread/INFO]: ========== How to Play ==========[m
+[18:25:19] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:25:19] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:25:24] [Server thread/INFO]: Level 1 won![m
+[18:25:24] [Server thread/INFO]: Level 1 won![m
+[18:26:38] [Thread-63/INFO]: [RaspberryJuice] Connection reset
+[18:26:39] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57846.
+[18:26:40] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57860.
+[18:26:40] [Thread-65/INFO]: [RaspberryJuice] Starting input thread
+[18:26:40] [Thread-66/INFO]: [RaspberryJuice] Starting output thread!
+[18:26:40] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:26:43] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:26:46] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:26:49] [Server thread/INFO]: ========== How to Play ==========[m
+[18:26:49] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:26:49] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:26:57] [Server thread/INFO]: Level 1 won![m
+[18:29:03] [Thread-65/INFO]: [RaspberryJuice] Connection reset
+[18:29:04] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57860.
+[18:29:06] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57886.
+[18:29:06] [Thread-67/INFO]: [RaspberryJuice] Starting input thread
+[18:29:06] [Thread-68/INFO]: [RaspberryJuice] Starting output thread!
+[18:29:06] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:29:09] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:29:12] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:29:15] [Server thread/INFO]: ========== How to Play ==========[m
+[18:29:15] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:29:15] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:29:21] [Server thread/INFO]: Level 1 won![m
+[18:30:46] [Thread-67/INFO]: [RaspberryJuice] Connection reset
+[18:30:46] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57886.
+[18:30:47] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57895.
+[18:30:47] [Thread-69/INFO]: [RaspberryJuice] Starting input thread
+[18:30:47] [Thread-70/INFO]: [RaspberryJuice] Starting output thread!
+[18:30:48] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:30:50] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:30:53] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:30:56] [Server thread/INFO]: ========== How to Play ==========[m
+[18:30:56] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:30:56] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:31:02] [Server thread/INFO]: Level 1 won![m
+[18:31:36] [Thread-69/INFO]: [RaspberryJuice] Connection reset
+[18:31:36] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57895.
+[18:31:38] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57904.
+[18:31:38] [Thread-71/INFO]: [RaspberryJuice] Starting input thread
+[18:31:38] [Thread-72/INFO]: [RaspberryJuice] Starting output thread!
+[18:31:38] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:31:41] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:31:44] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:31:47] [Server thread/INFO]: ========== How to Play ==========[m
+[18:31:47] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:31:47] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:32:00] [Server thread/INFO]: Level 1 won![m
+[18:32:30] [Server thread/INFO]: Level 2 won![m
+[18:33:45] [Thread-71/INFO]: [RaspberryJuice] Connection reset
+[18:33:45] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57904.
+[18:33:46] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:57921.
+[18:33:46] [Thread-73/INFO]: [RaspberryJuice] Starting input thread
+[18:33:46] [Thread-74/INFO]: [RaspberryJuice] Starting output thread!
+[18:33:46] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:33:49] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:33:52] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:33:55] [Server thread/INFO]: ========== How to Play ==========[m
+[18:33:55] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:33:55] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:34:01] [Server thread/INFO]: Level 1 won![m
+[18:34:01] [Server thread/INFO]: Level 1 won![m
+[18:35:04] [Server thread/INFO]: Level 2 won![m
+[18:45:26] [Thread-73/INFO]: [RaspberryJuice] Connection reset
+[18:45:26] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:57921.
+[18:45:28] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58035.
+[18:45:28] [Thread-75/INFO]: [RaspberryJuice] Starting input thread
+[18:45:28] [Thread-76/INFO]: [RaspberryJuice] Starting output thread!
+[18:45:28] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:45:31] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:45:34] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:45:37] [Server thread/INFO]: ========== How to Play ==========[m
+[18:45:37] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:45:37] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:45:45] [Server thread/INFO]: Level 1 won![m
+[18:46:20] [Server thread/INFO]: Level 2 won![m
+[18:46:32] [Server thread/INFO]: Resetting level...[m
+[18:47:19] [Thread-75/INFO]: [RaspberryJuice] Connection reset
+[18:47:19] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58035.
+[18:47:22] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58047.
+[18:47:22] [Thread-77/INFO]: [RaspberryJuice] Starting input thread
+[18:47:22] [Thread-78/INFO]: [RaspberryJuice] Starting output thread!
+[18:47:22] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:47:25] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:47:28] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:47:31] [Server thread/INFO]: ========== How to Play ==========[m
+[18:47:31] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:47:31] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:47:37] [Server thread/INFO]: Level 1 won![m
+[18:47:37] [Server thread/INFO]: Level 1 won![m
+[18:48:33] [Server thread/INFO]: Resetting level...[m
+[18:48:56] [Server thread/INFO]: Level 2 won![m
+[18:48:57] [Server thread/INFO]: Level 2 won![m
+[18:49:39] [Thread-77/INFO]: [RaspberryJuice] Connection reset
+[18:49:39] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58047.
+[18:49:40] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58060.
+[18:49:40] [Thread-79/INFO]: [RaspberryJuice] Starting input thread
+[18:49:40] [Thread-80/INFO]: [RaspberryJuice] Starting output thread!
+[18:49:41] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:49:44] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:49:47] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:49:50] [Server thread/INFO]: ========== How to Play ==========[m
+[18:49:50] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:49:50] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:50:08] [Server thread/INFO]: Level 1 won![m
+[18:50:32] [Server thread/INFO]: Level 2 won![m
+[18:51:39] [Thread-79/INFO]: [RaspberryJuice] Connection reset
+[18:51:39] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58060.
+[18:51:40] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58075.
+[18:51:40] [Thread-81/INFO]: [RaspberryJuice] Starting input thread
+[18:51:40] [Thread-82/INFO]: [RaspberryJuice] Starting output thread!
+[18:51:40] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:51:43] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:51:46] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:51:49] [Server thread/INFO]: ========== How to Play ==========[m
+[18:51:49] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:51:49] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:51:55] [Server thread/INFO]: Level 1 won![m
+[18:52:17] [Server thread/INFO]: Level 2 won![m
+[18:52:54] [Thread-81/INFO]: [RaspberryJuice] Connection reset
+[18:52:54] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58075.
+[18:52:56] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58081.
+[18:52:56] [Thread-83/INFO]: [RaspberryJuice] Starting input thread
+[18:52:56] [Thread-84/INFO]: [RaspberryJuice] Starting output thread!
+[18:52:56] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[18:52:59] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[18:53:02] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[18:53:05] [Server thread/INFO]: ========== How to Play ==========[m
+[18:53:05] [Server thread/INFO]: Control the gold block by left clicking the wool blocks.[m
+[18:53:05] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[18:53:34] [Server thread/INFO]: Level 1 won![m
+[18:53:35] [Server thread/INFO]: Level 1 won![m
+[18:53:35] [Server thread/INFO]: Level 1 won![m
+[18:53:57] [Server thread/INFO]: Level 2 won![m
+[18:54:04] [Server thread/INFO]: Resetting level...[m
+[18:55:02] [Server thread/INFO]: Level 3 won![m
+[18:55:02] [Server thread/INFO]: You win![m
+[18:55:03] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58081.
+[18:55:05] [Server thread/INFO]: GavGrub fell from a high place
+[19:03:56] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58273.
+[19:03:56] [Thread-85/INFO]: [RaspberryJuice] Starting input thread
+[19:03:56] [Thread-86/INFO]: [RaspberryJuice] Starting output thread!
+[19:03:57] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58273.
+[19:03:58] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58275.
+[19:03:58] [Thread-87/INFO]: [RaspberryJuice] Starting input thread
+[19:03:58] [Thread-88/INFO]: [RaspberryJuice] Starting output thread!
+[19:03:59] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58275.
+[19:04:40] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58277.
+[19:04:40] [Thread-89/INFO]: [RaspberryJuice] Starting input thread
+[19:04:40] [Thread-90/INFO]: [RaspberryJuice] Starting output thread!
+[19:04:40] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:04:43] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:04:46] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:04:49] [Server thread/INFO]: ========== How to Play ==========[m
+[19:04:49] [Server thread/INFO]: Control the diamond block by left clicking the wool blocks.[m
+[19:04:49] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[19:04:49] [Server thread/INFO]: Reach the gold block to win.[m
+[19:05:03] [Thread-89/INFO]: [RaspberryJuice] Connection reset
+[19:05:03] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58277.
+[19:05:42] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58323.
+[19:05:42] [Thread-91/INFO]: [RaspberryJuice] Starting input thread
+[19:05:42] [Thread-92/INFO]: [RaspberryJuice] Starting output thread!
+[19:05:42] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:05:45] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:05:48] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:05:51] [Server thread/INFO]: ========== How to Play ==========[m
+[19:05:51] [Server thread/INFO]: Control the diamond block by left clicking the wool blocks.[m
+[19:05:51] [Server thread/INFO]: Reset the level by left clicking the trapdoor.[m
+[19:05:51] [Server thread/INFO]: Reach the gold block to win.[m
+[19:06:53] [Thread-91/INFO]: [RaspberryJuice] Connection reset
+[19:06:53] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58323.
+[19:06:55] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58334.
+[19:06:55] [Thread-93/INFO]: [RaspberryJuice] Starting input thread
+[19:06:55] [Thread-94/INFO]: [RaspberryJuice] Starting output thread!
+[19:06:55] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:06:58] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:07:01] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:07:04] [Server thread/INFO]: ========== How to Play ==========[m
+[19:07:04] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:07:04] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:07:04] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:07:19] [Server thread/INFO]: Gave 1 [Stone Sword] to GavGrub
+[19:07:28] [Server thread/INFO]: Level 1 won![m
+[19:07:47] [Server thread/INFO]: Resetting level...[m
+[19:08:12] [Server thread/INFO]: Level 2 won![m
+[19:10:42] [Thread-93/INFO]: [RaspberryJuice] Connection reset
+[19:10:42] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58334.
+[19:10:48] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58374.
+[19:10:48] [Thread-95/INFO]: [RaspberryJuice] Starting input thread
+[19:10:48] [Thread-96/INFO]: [RaspberryJuice] Starting output thread!
+[19:10:48] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:10:51] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:10:54] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:10:57] [Server thread/INFO]: ========== How to Play ==========[m
+[19:10:57] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:10:57] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:10:57] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:11:05] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58377.
+[19:11:05] [Thread-97/INFO]: [RaspberryJuice] Starting input thread
+[19:11:05] [Thread-98/INFO]: [RaspberryJuice] Starting output thread!
+[19:11:06] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:11:08] [Thread-95/INFO]: [RaspberryJuice] Connection reset
+[19:11:08] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58374.
+[19:11:09] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:11:12] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:11:15] [Server thread/INFO]: ========== How to Play ==========[m
+[19:11:15] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:11:15] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:11:15] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:11:23] [Server thread/INFO]: Level 1 won![m
+[19:11:48] [Server thread/INFO]: Level 2 won![m
+[19:12:30] [Server thread/INFO]: Level 3 won![m
+[19:12:30] [Server thread/INFO]: You win![m
+[19:12:30] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58377.
+[19:12:54] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58387.
+[19:12:54] [Thread-99/INFO]: [RaspberryJuice] Starting input thread
+[19:12:54] [Thread-100/INFO]: [RaspberryJuice] Starting output thread!
+[19:12:55] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:12:58] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:13:01] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:13:04] [Server thread/INFO]: ========== How to Play ==========[m
+[19:13:04] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:13:04] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:13:04] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:13:08] [Server thread/INFO]: GavGrub lost connection: Disconnected
+[19:13:08] [Server thread/INFO]: GavGrub left the game
+[19:13:11] [Thread-99/INFO]: [RaspberryJuice] Connection reset
+[19:13:11] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58387.
+[19:13:40] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58416.
+[19:13:40] [Thread-101/INFO]: [RaspberryJuice] Starting input thread
+[19:13:40] [Thread-102/INFO]: [RaspberryJuice] Starting output thread!
+[19:13:41] [Server thread/WARN]: [RaspberryJuice] Error occured handling command
+[19:13:41] [Server thread/WARN]: java.lang.NullPointerException
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleCommand(RemoteSession.java:360)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleLine(RemoteSession.java:163)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.tick(RemoteSession.java:143)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RaspberryJuicePlugin$TickHandler.run(RaspberryJuicePlugin.java:237)
+[19:13:41] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftTask.run(CraftTask.java:81)
+[19:13:41] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:394)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.b(MinecraftServer.java:1022)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.DedicatedServer.b(DedicatedServer.java:393)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.a(MinecraftServer.java:970)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.run(MinecraftServer.java:815)
+[19:13:41] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:829)
+[19:13:41] [Server thread/WARN]: [RaspberryJuice] Error occured handling command
+[19:13:41] [Server thread/WARN]: java.lang.NullPointerException
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleCommand(RemoteSession.java:398)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleLine(RemoteSession.java:163)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.tick(RemoteSession.java:143)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RaspberryJuicePlugin$TickHandler.run(RaspberryJuicePlugin.java:237)
+[19:13:41] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftTask.run(CraftTask.java:81)
+[19:13:41] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:394)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.b(MinecraftServer.java:1022)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.DedicatedServer.b(DedicatedServer.java:393)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.a(MinecraftServer.java:970)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.run(MinecraftServer.java:815)
+[19:13:41] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:829)
+[19:13:41] [Server thread/WARN]: [RaspberryJuice] Error occured handling command
+[19:13:41] [Server thread/WARN]: java.lang.NullPointerException
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleCommand(RemoteSession.java:382)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.handleLine(RemoteSession.java:163)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RemoteSession.tick(RemoteSession.java:143)
+[19:13:41] [Server thread/WARN]: 	at net.zhuoweizhang.raspberryjuice.RaspberryJuicePlugin$TickHandler.run(RaspberryJuicePlugin.java:237)
+[19:13:41] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftTask.run(CraftTask.java:81)
+[19:13:41] [Server thread/WARN]: 	at org.bukkit.craftbukkit.v1_14_R1.scheduler.CraftScheduler.mainThreadHeartbeat(CraftScheduler.java:394)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.b(MinecraftServer.java:1022)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.DedicatedServer.b(DedicatedServer.java:393)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.a(MinecraftServer.java:970)
+[19:13:41] [Server thread/WARN]: 	at net.minecraft.server.v1_14_R1.MinecraftServer.run(MinecraftServer.java:815)
+[19:13:41] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:829)
+[19:13:41] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:13:44] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:13:44] [Thread-101/INFO]: [RaspberryJuice] Connection reset
+[19:13:44] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58416.
+[19:14:52] [User Authenticator #4/INFO]: UUID of player GavGrub is aa860762-dea3-4fc3-ae57-af32020b1800
+[19:14:52] [Server thread/INFO]: Welcome GavGrub[m
+[19:14:52] [Server thread/INFO]: GavGrub[/127.0.0.1:58652] logged in with entity id 7900 at ([world]0.6429613953425689, 124.0, -1.300000011920929)
+[19:15:03] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58656.
+[19:15:03] [Thread-103/INFO]: [RaspberryJuice] Starting input thread
+[19:15:03] [Thread-104/INFO]: [RaspberryJuice] Starting output thread!
+[19:15:03] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:15:06] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:15:09] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:15:12] [Server thread/INFO]: ========== How to Play ==========[m
+[19:15:12] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:15:12] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:15:12] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:15:21] [Server thread/INFO]: Level 1 won![m
+[19:15:21] [Server thread/INFO]: Level 1 won![m
+[19:15:41] [Thread-103/INFO]: [RaspberryJuice] Connection reset
+[19:15:41] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58656.
+[19:15:44] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58667.
+[19:15:44] [Thread-105/INFO]: [RaspberryJuice] Starting input thread
+[19:15:44] [Thread-106/INFO]: [RaspberryJuice] Starting output thread!
+[19:15:45] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:15:48] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:15:51] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:15:54] [Server thread/INFO]: ========== How to Play ==========[m
+[19:15:54] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:15:54] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:15:54] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:16:05] [Server thread/INFO]: Level 1 won![m
+[19:16:28] [Server thread/INFO]: Level 2 won![m
+[19:17:14] [Server thread/INFO]: Level 3 won![m
+[19:17:14] [Server thread/INFO]: You win![m
+[19:17:14] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58667.
+[19:17:36] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58683.
+[19:17:36] [Thread-107/INFO]: [RaspberryJuice] Starting input thread
+[19:17:36] [Thread-108/INFO]: [RaspberryJuice] Starting output thread!
+[19:17:36] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:17:39] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:17:42] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:17:45] [Server thread/INFO]: ========== How to Play ==========[m
+[19:17:45] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:17:45] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:17:45] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:17:54] [Server thread/INFO]: Level 1 won![m
+[19:18:15] [Server thread/INFO]: Level 2 won![m
+[19:18:23] [Server thread/INFO]: Resetting level...[m
+[19:19:00] [Server thread/INFO]: Level 3 won![m
+[19:19:00] [Server thread/INFO]: You win![m
+[19:19:03] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58683.
+[19:19:13] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58691.
+[19:19:13] [Thread-109/INFO]: [RaspberryJuice] Starting input thread
+[19:19:13] [Thread-110/INFO]: [RaspberryJuice] Starting output thread!
+[19:19:14] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:19:17] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:19:20] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:19:23] [Server thread/INFO]: ========== How to Play ==========[m
+[19:19:23] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:19:23] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:19:23] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:19:30] [Server thread/INFO]: Level 1 won![m
+[19:19:49] [Server thread/INFO]: Level 2 won![m
+[19:20:24] [Server thread/INFO]: Level 3 won![m
+[19:20:24] [Server thread/INFO]: You win![m
+[19:20:27] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58691.
+[19:20:30] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58699.
+[19:20:30] [Thread-111/INFO]: [RaspberryJuice] Starting input thread
+[19:20:30] [Thread-112/INFO]: [RaspberryJuice] Starting output thread!
+[19:20:30] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:20:33] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:20:36] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:20:39] [Server thread/INFO]: ========== How to Play ==========[m
+[19:20:39] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:20:39] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:20:39] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:20:45] [Thread-111/INFO]: [RaspberryJuice] Connection reset
+[19:20:45] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58699.
+[19:23:36] [Server thread/INFO]: Set GavGrub's game mode to Adventure Mode
+[19:24:02] [Server thread/INFO]: Gave 64 [Golden Apple] to GavGrub
+[19:30:02] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:58826.
+[19:30:02] [Thread-113/INFO]: [RaspberryJuice] Starting input thread
+[19:30:02] [Thread-114/INFO]: [RaspberryJuice] Starting output thread!
+[19:30:03] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[19:30:06] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[19:30:09] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[19:30:12] [Server thread/INFO]: ========== How to Play ==========[m
+[19:30:12] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[19:30:12] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[19:30:12] [Server thread/INFO]: - Reach the gold block to win.[m
+[19:31:02] [Thread-113/INFO]: [RaspberryJuice] Connection reset
+[19:31:02] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:58826.
+[20:04:21] [Thread-6/INFO]: [RaspberryJuice] Opened connection to/127.0.0.1:59021.
+[20:04:21] [Thread-115/INFO]: [RaspberryJuice] Starting input thread
+[20:04:21] [Thread-116/INFO]: [RaspberryJuice] Starting output thread!
+[20:04:21] [Server thread/INFO]: Welcome, my unwitting guest, to The Cube of Eternity! A masterpiece of my own design. You see, you're not just in an escape room—you are the escape room. Trapped within this steel labyrinth, every wall, every corner, every flickering screen dances to my whims.[m
+[20:04:24] [Server thread/INFO]: But don’t worry, I’ve made it simple: all you need to do is play my little video game. The rules? Win, and you might earn your freedom. Lose... well, let’s just say this cube will be the last thing you see.[m
+[20:04:27] [Server thread/INFO]: *The villain's laugh echoes through the cube.*[m
+[20:04:30] [Server thread/INFO]: ========== How to Play ==========[m
+[20:04:30] [Server thread/INFO]: - Control the diamond block by left clicking the wool blocks.[m
+[20:04:30] [Server thread/INFO]: - Reset the level by left clicking the trapdoor.[m
+[20:04:30] [Server thread/INFO]: - Reach the gold block to win.[m
+[20:05:23] [Server thread/INFO]: Level 1 won![m
+[20:05:43] [Server thread/INFO]: Resetting level...[m
+[20:06:34] [Server thread/INFO]: Level 2 won![m
+[20:07:07] [Server thread/INFO]: Resetting level...[m
+[20:09:04] [Server thread/INFO]: Level 3 won![m
+[20:09:04] [Server thread/INFO]: You win![m
+[20:09:07] [Server thread/INFO]: [RaspberryJuice] Closed connection to/127.0.0.1:59021.
+[20:09:29] [Server thread/INFO]: GavGrub lost connection: Disconnected
+[20:09:29] [Server thread/INFO]: GavGrub left the game
